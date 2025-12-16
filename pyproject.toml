@@ -1,0 +1,11 @@
+[project]
+name = "citydriving"
+version = "0.1.0"
+description = "Autonomous car learning to navigate the City Map"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy",
+    "torch",
+    "PyQt6",
+]
