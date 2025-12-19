@@ -12,7 +12,7 @@ GAMMA = 0.95        Discount factor for future rewards (0 to 1). Hint: Usually 0
 
 LR = 0.005  Learning rate for neural network optimizer. Hint: Usually 0.0001 to 0.01. Set to half of the range
 
-TAU = 0.001 Polyak averaging coefficient for soft target updates. Hint: Usually 0.001 to 0.01. Set to half of the range
+TAU = 0.001 Polyak averaging coefficient for soft target updates. Hint: Usually 0.001 to 0.01. Set to low value of the range
 
 MAX_CONSECUTIVE_CRASHES = 5  Reset after this many crashes. Hint: Usually 2-10. Set to half of the range
 
